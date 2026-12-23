@@ -1,4 +1,4 @@
-﻿# Research Task: Claude Code vs Codex vs OpenCode — What Is Better and When?
+# Research Task: Claude Code vs Codex vs OpenCode — What Is Better and When?
 
 Compare Claude Code, OpenAI Codex, and OpenCode for a developer who uses AI coding agents heavily.
 

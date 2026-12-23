@@ -40,7 +40,7 @@ Do not implement P2-P6 unless the user explicitly asks.
 Codex must be opened from the repository root to see this repo-local skill:
 
 ```text
-C:\Users\hustlePC\PycharmProjects\research-local-xiaomi
+<path-to-repo>/research-local-xiaomi
 ```
 
 If `.codex/skills/use-research-xm/SKILL.md` or `docs/COMMANDS_REFERENCE.md` is missing, Codex is likely in the wrong workspace.

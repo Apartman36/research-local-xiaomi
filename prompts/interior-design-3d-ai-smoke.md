@@ -1,4 +1,4 @@
-﻿# Research Task: AI Interior Design and 3D Apartment Visualization
+# Research Task: AI Interior Design and 3D Apartment Visualization
 
 Research current AI tools and implementation approaches for apartment interior design, 3D room visualization, room redesign from photos, floorplan-to-3D workflows, furniture placement, and realistic interior rendering.
 

@@ -11,7 +11,7 @@ Before proposing or implementing v0.5 work, read `docs/V05_NEXT_PATCHES_REMINDER
 Codex must be opened from the repository root to see repo-local skills:
 
 ```text
-C:\Users\hustlePC\PycharmProjects\research-local-xiaomi
+<path-to-repo>/research-local-xiaomi
 ```
 
 If `.codex/skills/use-research-xm/SKILL.md` or `docs/COMMANDS_REFERENCE.md` is missing, Codex is likely in the wrong workspace.
