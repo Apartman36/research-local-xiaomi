@@ -1,4 +1,4 @@
-﻿# Research Task: Open-Source AI Interior Design and Room Visualization Projects
+# Research Task: Open-Source AI Interior Design and Room Visualization Projects
 
 Find open-source GitHub repositories, technical demos, papers with code, and implementation references for AI interior design, room redesign, floorplan-to-3D, furniture placement, and image-conditioned room generation.
 

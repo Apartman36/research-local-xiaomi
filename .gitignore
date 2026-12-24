@@ -11,6 +11,7 @@ logs/
 input/
 opencode-direct-smoke*.jsonl
 .idea/
+.vscode/
 
 runs/*
 !runs/.gitkeep

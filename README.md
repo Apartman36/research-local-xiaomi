@@ -591,7 +591,7 @@ OpenCode is the default search adapter for real web runs, but it is deliberately
 Open Codex from the repository root:
 
 ```text
-C:\Users\hustlePC\PycharmProjects\research-local-xiaomi
+<path-to-repo>/research-local-xiaomi
 ```
 
 The repo-local skill must be visible at `.codex/skills/use-research-xm/SKILL.md`, and command docs at `docs/COMMANDS_REFERENCE.md`. If those files are missing, Codex is likely in the wrong workspace.
@@ -640,12 +640,6 @@ That is expected. OpenCode is not supposed to write files in this architecture. 
 - Chunked/section writer for large source counts.
 - Optional insights/backlog extraction stage.
 
-## GitHub Remote
+## License
 
-After the GitHub repository exists and authentication is available:
-
-```powershell
-git remote add origin https://github.com/Apartman36/research-local-xiaomi.git
-git branch -M main
-git push -u origin main
-```
+Released under the [MIT License](LICENSE).

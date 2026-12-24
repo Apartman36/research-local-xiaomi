@@ -1,4 +1,4 @@
-﻿# Follow-Up Research Task: Geometry-Preserving Interior Visualization
+# Follow-Up Research Task: Geometry-Preserving Interior Visualization
 
 Continue the previous research about preserving exact apartment geometry while generating renovation visualizations.
 

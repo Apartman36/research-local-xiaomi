@@ -349,7 +349,7 @@ P1 improves honesty and quota warnings; it does not provide perfect provider bil
 Codex must start from the repository root:
 
 ```text
-C:\Users\hustlePC\PycharmProjects\research-local-xiaomi
+<path-to-repo>/research-local-xiaomi
 ```
 
 Check that `.codex/skills/use-research-xm/SKILL.md` and `docs/COMMANDS_REFERENCE.md` are visible. If not, Codex is likely in the wrong workspace.
